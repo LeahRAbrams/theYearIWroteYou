@@ -20,9 +20,16 @@
       <a href="index.html" aria-current="page">Home</a>
       <a href="about.html">About the Authors</a>
       <a href="writing.html">Other Writing</a>
-      <a href="events.html">Events</a>
-      <a href="launch.html">Launch Party</a>
-      <a href="bookclub.html">Host a Book Club</a>
+      <div class="nav-item has-sub">
+        <a href="events.html">Events</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="events-menu" aria-label="More Events pages">
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg>
+        </button>
+        <div class="subnav" id="events-menu">
+          <a href="launch.html">Launch Party</a>
+          <a href="bookclub.html">Host a Book Club</a>
+        </div>
+      </div>
     </nav>
   </div>
 </header>

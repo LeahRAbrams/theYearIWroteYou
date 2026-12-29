@@ -71,3 +71,13 @@ document.querySelectorAll(".carousel").forEach((carousel) => {
   if (slides.length < 2) { prev.hidden = next.hidden = dotsBox.hidden = true; }
   render();
 });
+
+// Events dropdown: hover/focus opens it on desktop (CSS); the arrow button
+// opens it on touch screens and for keyboard users.
+document.querySelectorAll(".has-sub").forEach((item) => {
+  const btn = item.querySelector(".sub-toggle");
+  const set = (open) => { item.classList.toggle("open", open); btn.setAttribute("aria-expanded", open); };
+  btn.addEventListener("click", (e) => { e.stopPropagation(); set(!item.classList.contains("open")); });
+  document.addEventListener("click", (e) => { if (!item.contains(e.target)) set(false); });
+  item.addEventListener("keydown", (e) => { if (e.key === "Escape") { set(false); btn.focus(); } });
+});
