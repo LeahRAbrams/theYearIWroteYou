@@ -236,7 +236,7 @@ html:not(.js) .carousel { grid-template-columns: 1fr; }
 .authors { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; max-width: 860px; margin: 0 auto; }
 .author { text-align: center; }
 .headshot {
-  width: 140px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; margin: 0 auto 22px;
+  width: 168px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; margin: 0 auto 22px;
   background: linear-gradient(140deg, var(--cream), var(--yellow));
   color: var(--turquoise); display: grid; place-items: center;
   font-family: var(--sans); font-size: 32px; font-weight: 500;
@@ -248,9 +248,9 @@ html:not(.js) .carousel { grid-template-columns: 1fr; }
 .more { text-align: center; margin-top: 36px; }
 
 /* author page */
-.author-full { display: grid; grid-template-columns: 160px 1fr; gap: 40px; margin-bottom: 64px; }
+.author-full { display: grid; grid-template-columns: 192px 1fr; gap: 40px; margin-bottom: 64px; }
 .author-full:last-child { margin-bottom: 0; }
-.author-full .headshot { width: 160px; margin: 0; }
+.author-full .headshot { width: 192px; margin: 0; }
 .author-full h3 { font-family: var(--sans); font-weight: 500; font-size: 28px; margin: 0 0 2px; }
 
 /* page header (inner pages) */
