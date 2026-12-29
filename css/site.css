@@ -192,16 +192,45 @@ p { margin: 0 0 1.15em; }
   color: var(--pink);
 }
 
-/* praise */
+/* praise carousel */
 .praise { text-align: center; }
-.praise blockquote { margin: 0 auto 44px; max-width: 760px; }
-.praise blockquote:last-child { margin-bottom: 0; }
-.praise blockquote p {
-  font-size: clamp(24px, 3vw, 32px); line-height: 1.35; font-style: italic; color: var(--ink);
-  margin-bottom: 16px;
+.carousel {
+  position: relative; max-width: 900px; margin: 0 auto;
+  display: grid; grid-template-columns: 48px 1fr 48px; align-items: center; gap: 16px;
+}
+.carousel-track {
+  display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  scrollbar-width: none; outline: none; align-items: center;
+}
+.carousel-track::-webkit-scrollbar { display: none; }
+.carousel-track:focus-visible { box-shadow: 0 0 0 2px var(--turquoise); }
+.slide {
+  flex: 0 0 100%; scroll-snap-align: center; margin: 0; padding: 0 12px;
+}
+.slide p {
+  font-size: clamp(20px, 2.2vw, 24px); line-height: 1.5; font-style: italic; color: var(--ink);
+  margin: 0 0 18px;
 }
 .praise cite { font-style: normal; font-family: var(--sans); font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--olive); }
 .praise cite em { font-family: var(--serif); font-size: 16px; letter-spacing: 0; text-transform: none; font-style: italic; }
+
+.carousel-btn {
+  width: 48px; height: 48px; border-radius: 50%; padding: 0; cursor: pointer;
+  border: 1.5px solid var(--turquoise); background: transparent; color: var(--turquoise);
+  display: grid; place-items: center; transition: background .2s, color .2s, opacity .2s;
+}
+.carousel-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.carousel-btn:hover:not(:disabled) { background: var(--turquoise); color: var(--paper); }
+.carousel-btn:disabled { opacity: .3; cursor: default; }
+.carousel-dots { grid-column: 1 / -1; display: flex; justify-content: center; gap: 10px; margin-top: 28px; }
+.carousel-dots button {
+  width: 10px; height: 10px; border-radius: 50%; padding: 0; border: 0; cursor: pointer;
+  background: var(--line); transition: background .2s, transform .2s;
+}
+.carousel-dots button[aria-selected="true"] { background: var(--pink); transform: scale(1.2); }
+/* without JavaScript: no buttons, swipe/scroll still works */
+html:not(.js) .carousel-btn, html:not(.js) .carousel-dots { display: none; }
+html:not(.js) .carousel { grid-template-columns: 1fr; }
 
 /* authors */
 .authors { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; max-width: 860px; margin: 0 auto; }
@@ -300,6 +329,12 @@ p { margin: 0 0 1.15em; }
   .author-full { grid-template-columns: 1fr; gap: 20px; text-align: center; }
   .author-full .headshot { margin: 0 auto; }
   .list li { grid-template-columns: 1fr; gap: 4px; }
+  .carousel { grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .carousel-track { grid-column: 1 / -1; grid-row: 1; }
+  .carousel-btn { grid-row: 2; margin-top: 24px; }
+  .carousel-btn.prev { justify-self: end; }
+  .carousel-btn.next { justify-self: start; }
+  .carousel-dots { grid-row: 3; margin-top: 18px; }
   section.block { padding: 72px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
