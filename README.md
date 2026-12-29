@@ -19,7 +19,6 @@ Then open http://127.0.0.1:8765
 - `index.html`: cover, about the book, praise, the authors, contact email
 - `about.html`: author bios
 - `events.html`: book launch, readings, podcasts, tour dates
-- `writing.html`: other writing by Leah and Sara
 - `bookclub.html`: book club discussion questions and invitation for a virtual visit
 - `launch.html`: launch party details (date, venue, RSVP are placeholders)
 - `css/site.css`: all styles; the colors are variables at the top
