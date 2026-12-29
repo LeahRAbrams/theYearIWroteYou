@@ -20,6 +20,7 @@ Then open http://127.0.0.1:8765
 - `about.html`: author bios
 - `events.html`: book launch, readings, podcasts, tour dates
 - `writing.html`: other writing by Leah and Sara
+- `bookclub.html`: book club discussion questions and invitation for a virtual visit
 - `css/site.css`: all styles; the colors are variables at the top
 - `images/cover.png`: the book cover
 - `images/leah.jpg`, `images/sara.jpg`: headshots cropped to 400×400 for the web
