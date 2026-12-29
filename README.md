@@ -18,7 +18,8 @@ Then open http://127.0.0.1:8765
 
 - `index.html`: cover, about the book, praise, the authors, contact email
 - `about.html`: author bios
-- `news.html`: news and other writing
+- `events.html`: book launch, readings, podcasts, tour dates
+- `writing.html`: other writing by Leah and Sara
 - `css/site.css`: all styles; the colors are variables at the top
 - `images/cover.png`: the book cover
 
