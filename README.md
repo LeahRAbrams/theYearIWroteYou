@@ -21,6 +21,7 @@ Then open http://127.0.0.1:8765
 - `events.html`: book launch, readings, podcasts, tour dates
 - `writing.html`: other writing by Leah and Sara
 - `bookclub.html`: book club discussion questions and invitation for a virtual visit
+- `launch.html`: launch party details (date, venue, RSVP are placeholders)
 - `css/site.css`: all styles; the colors are variables at the top
 - `images/cover.png`: the book cover
 - `images/leah.jpg`, `images/sara.jpg`: headshots cropped to 400×400 for the web
