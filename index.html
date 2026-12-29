@@ -62,11 +62,33 @@
   <section class="block tint praise" id="praise">
     <div class="section-head reveal"><h2>Advance praise</h2></div>
     <div class="wrap">
-      <blockquote class="reveal">
-        <!-- Paste the full Robin Black blurb here; add more <blockquote> blocks for other praise -->
-        <p>“Very simply, one of the most moving books I have read. How rare, perhaps unique, are such honest depictions of grief and its complexities, the fear, the humor, anger, love, unanswerable longing; and, here, the profoundly compassionate desire of two young women to help one another endure the unendurable. These letters constitute an immediate classic, a necessary read for those who have not yet faced the devastation and journey of loss in their lives, and a loving companion for those of us who have.”</p>
-        <cite>Robin Black, author of <em>Life Drawing</em></cite>
-      </blockquote>
+      <!-- Praise carousel: each <blockquote class="slide"> is one slide.
+           Add, remove or reorder slides freely; arrows and dots update themselves. -->
+      <div class="carousel reveal" aria-roledescription="carousel" aria-label="Advance praise">
+        <button class="carousel-btn prev" type="button" aria-label="Previous quote">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="carousel-track" tabindex="0">
+          <blockquote class="slide" role="group" aria-roledescription="slide" aria-label="1 of 3">
+            <p>“Very simply, one of the most moving books I have read. How rare, perhaps unique, are such honest depictions of grief and its complexities, the fear, the humor, anger, love, unanswerable longing; and, here, the profoundly compassionate desire of two young women to help one another endure the unendurable. These letters constitute an immediate classic, a necessary read for those who have not yet faced the devastation and journey of loss in their lives, and a loving companion for those of us who have.”</p>
+            <cite>Robin Black, author of <em>Life Drawing</em></cite>
+          </blockquote>
+          <blockquote class="slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+            <!-- DUPLICATE FOR TESTING: replace with another blurb or delete -->
+            <p>“Very simply, one of the most moving books I have read. How rare, perhaps unique, are such honest depictions of grief and its complexities, the fear, the humor, anger, love, unanswerable longing; and, here, the profoundly compassionate desire of two young women to help one another endure the unendurable. These letters constitute an immediate classic, a necessary read for those who have not yet faced the devastation and journey of loss in their lives, and a loving companion for those of us who have.”</p>
+            <cite>Robin Black, author of <em>Life Drawing</em></cite>
+          </blockquote>
+          <blockquote class="slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+            <!-- DUPLICATE FOR TESTING: replace with another blurb or delete -->
+            <p>“Very simply, one of the most moving books I have read. How rare, perhaps unique, are such honest depictions of grief and its complexities, the fear, the humor, anger, love, unanswerable longing; and, here, the profoundly compassionate desire of two young women to help one another endure the unendurable. These letters constitute an immediate classic, a necessary read for those who have not yet faced the devastation and journey of loss in their lives, and a loving companion for those of us who have.”</p>
+            <cite>Robin Black, author of <em>Life Drawing</em></cite>
+          </blockquote>
+        </div>
+        <button class="carousel-btn next" type="button" aria-label="Next quote">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+        </button>
+        <div class="carousel-dots" role="tablist" aria-label="Choose a quote"></div>
+      </div>
     </div>
   </section>
 
