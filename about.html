@@ -9,58 +9,75 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="site-title" href="index.html">The Year I Wrote You</a>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="about.html" aria-current="page">About the Authors</a>
-    <a href="news.html">News &amp; Writing</a>
-  </nav>
+  <div class="wrap">
+    <a class="site-title" href="index.html">The Year I Wrote You</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About the Authors</a>
+      <a href="news.html">News &amp; Writing</a>
+    </nav>
+  </div>
 </header>
 
 <main>
 
-  <h1>About the Authors</h1>
+  <div class="page-head">
+    <div class="eyebrow">The Year I Wrote You</div>
+    <h1>About the Authors</h1>
+  </div>
 
-  <section>
-    <div class="author-full">
-      <!-- Photo: save as images/leah.jpg, then replace "LA" with <img src="images/leah.jpg" alt="Leah R. Abrams"> -->
-      <div class="headshot">LA</div>
-      <div>
-        <h3>Leah R. Abrams</h3>
-        <p class="caps">PhD, MPH</p>
-        <p>Leah R. Abrams is a researcher at Tufts University. Alongside her research, she writes about illness, grief and caregiving, including an essay for <em>The Chronicle of Higher Education</em> on starting a faculty career in the middle of personal loss.</p>
-        <p><em>Bio draft: replace with Leah’s own.</em></p>
-        <p><a href="https://www.leahrabrams.com" target="_blank" rel="noopener">leahrabrams.com</a></p>
+  <section class="block">
+    <div class="col">
+      <div class="author-full reveal">
+        <!-- Photo: save as images/leah.jpg, then replace "LA" with <img src="images/leah.jpg" alt="Leah R. Abrams"> -->
+        <div class="headshot">LA</div>
+        <div>
+          <h3>Leah R. Abrams</h3>
+          <p class="caps">PhD, MPH</p>
+          <p>Leah R. Abrams is a researcher at Tufts University. Alongside her research, she writes about illness, grief and caregiving, including an essay for <em>The Chronicle of Higher Education</em> on starting a faculty career in the middle of personal loss.</p>
+          <p><em>Bio draft: replace with Leah’s own.</em></p>
+          <p><a href="https://www.leahrabrams.com" target="_blank" rel="noopener">leahrabrams.com</a></p>
+        </div>
       </div>
-    </div>
-    <div class="author-full">
-      <!-- Photo: save as images/sara.jpg -->
-      <div class="headshot">SM</div>
-      <div>
-        <h3>Sara N. Mann</h3>
-        <p class="caps">Writer &amp; visual artist</p>
-        <p>Sara N. Mann is a writer and visual artist. Her books include <em>Linked, Still</em>, a visual memoir. She lives in Canada with her family.</p>
-        <p><em>Bio draft: replace with Sara’s own.</em></p>
-        <p><a href="https://www.saramann.me" target="_blank" rel="noopener">saramann.me</a></p>
+      <div class="author-full reveal">
+        <!-- Photo: save as images/sara.jpg -->
+        <div class="headshot">SM</div>
+        <div>
+          <h3>Sara N. Mann</h3>
+          <p class="caps">Writer &amp; visual artist</p>
+          <p>Sara N. Mann is a writer and visual artist. Her books include <em>Linked, Still</em>, a visual memoir. She lives in Canada with her family.</p>
+          <p><em>Bio draft: replace with Sara’s own.</em></p>
+          <p><a href="https://www.saramann.me" target="_blank" rel="noopener">saramann.me</a></p>
+        </div>
       </div>
     </div>
   </section>
 
-  <section>
-    <h2>How the book began</h2>
-    <p>The Year I Wrote You started as real correspondence. Across 2022 and 2023, Leah and Sara wrote each other 110 emails while Leah’s husband was dying of brain cancer and Sara was grieving her mother. Those letters, edited and shaped, became this memoir.</p>
-    <p><em>Draft: replace with the authors’ own account.</em></p>
+  <section class="block tint">
+    <div class="section-head reveal"><h2>How the book began</h2></div>
+    <div class="col reveal">
+      <p class="dropcap">The Year I Wrote You started as real correspondence. Across 2022 and 2023, Leah and Sara wrote each other 110 emails while Leah’s husband was dying of brain cancer and Sara was grieving her mother. Those letters, edited and shaped, became this memoir.</p>
+      <p><em>Draft: replace with the authors’ own account.</em></p>
+    </div>
   </section>
 
+  <section class="closing">
+    <div class="eyebrow">May 2027 · Galiot Press</div>
+    <h2>Get in touch</h2>
+    <p>For events, book clubs, interviews and media requests</p>
+    <p class="email"><a href="mailto:theyeariwroteyou@gmail.com">theyeariwroteyou@gmail.com</a></p>
+  </section>
 </main>
 
 <footer class="site-footer">
-  © 2026 Leah R. Abrams &amp; Sara N. Mann · <a href="mailto:theyeariwroteyou@gmail.com">theyeariwroteyou@gmail.com</a>
+  © 2026 Leah R. Abrams &amp; Sara N. Mann · Published by <a href="https://galiotpress.com/" target="_blank" rel="noopener">Galiot Press</a>
 </footer>
 
+<script src="js/site.js"></script>
 </body>
 </html>

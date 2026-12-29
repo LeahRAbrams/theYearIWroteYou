@@ -1,6 +1,6 @@
 # The Year I Wrote You: book website
 
-A static site (plain HTML and CSS, no JavaScript, no build step) for *The Year I Wrote You: A Memoir in Letters* by Leah R. Abrams and Sara N. Mann (Galiot Press, May 2027).
+A static site (plain HTML and CSS, a few lines of JavaScript for fade-ins, no build step) for *The Year I Wrote You: A Memoir in Letters* by Leah R. Abrams and Sara N. Mann (Galiot Press, May 2027).
 
 The design follows the book cover:
 - **Colors:** yellow `#EDC457`, turquoise `#2F6F60`, pink `#D2247A` (accents only), with cloud cream `#EFE6CC` and olive `#4F5A47` taken from the cover

@@ -9,49 +9,59 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="site-title" href="index.html">The Year I Wrote You</a>
-  <nav class="nav">
-    <a href="index.html">Home</a>
-    <a href="about.html">About the Authors</a>
-    <a href="news.html" aria-current="page">News &amp; Writing</a>
-  </nav>
+  <div class="wrap">
+    <a class="site-title" href="index.html">The Year I Wrote You</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About the Authors</a>
+      <a href="news.html" aria-current="page">News &amp; Writing</a>
+    </nav>
+  </div>
 </header>
 
 <main>
 
-  <h1>News &amp; Writing</h1>
+  <div class="page-head">
+    <div class="eyebrow">The Year I Wrote You</div>
+    <h1>News &amp; Writing</h1>
+  </div>
 
-  <section>
-    <h2>News</h2>
-    <ul class="list">
-      <li><span class="when">May 2027</span><span class="title">Publication day</span><span class="meta">Galiot Press · launch events to be announced</span></li>
-      <li><span class="when">June 2026</span><span class="title">Book deal announced</span><span class="meta">Publishers Marketplace · Galiot Press acquires <em>The Year I Wrote You</em></span></li>
-    </ul>
+  <section class="block">
+    <div class="col">
+      <div class="list-group reveal">
+        <h2>News</h2>
+        <ul class="list">
+          <li><span class="when">May 2027</span><div><span class="title">Publication day</span><span class="meta">Galiot Press · launch events to be announced</span></div></li>
+          <li><span class="when">June 2026</span><div><span class="title">Book deal announced</span><span class="meta">Publishers Marketplace · Galiot Press acquires <em>The Year I Wrote You</em></span></div></li>
+        </ul>
+      </div>
+      <div class="list-group reveal">
+        <h2>Other writing</h2>
+        <ul class="list">
+          <li><span class="when">Feb 2025</span><div><a class="title" href="https://www.chronicle.com/article/cancer-grief-and-academic-life" target="_blank" rel="noopener">Cancer, Grief, and Academic Life</a><span class="meta">Leah R. Abrams · The Chronicle of Higher Education</span></div></li>
+          <li><span class="when">Book</span><div><a class="title" href="https://www.saramann.me" target="_blank" rel="noopener">Linked, Still: a visual memoir</a><span class="meta">Sara N. Mann</span></div></li>
+        </ul>
+      </div>
+    </div>
   </section>
 
-  <section>
-    <h2>Other writing</h2>
-    <ul class="list">
-      <li><span class="when">February 2025</span><a class="title" href="https://www.chronicle.com/article/cancer-grief-and-academic-life" target="_blank" rel="noopener">Cancer, Grief, and Academic Life</a><span class="meta">Leah R. Abrams · The Chronicle of Higher Education</span></li>
-      <li><span class="when">Book</span><a class="title" href="https://www.saramann.me" target="_blank" rel="noopener">Linked, Still: a visual memoir</a><span class="meta">Sara N. Mann</span></li>
-    </ul>
-  </section>
-
-  <section class="contact">
-    <h2>Contact</h2>
-    <p>For events, book clubs, interviews and media requests:</p>
+  <section class="closing">
+    <div class="eyebrow">May 2027 · Galiot Press</div>
+    <h2>Get in touch</h2>
+    <p>For events, book clubs, interviews and media requests</p>
     <p class="email"><a href="mailto:theyeariwroteyou@gmail.com">theyeariwroteyou@gmail.com</a></p>
   </section>
-
 </main>
 
 <footer class="site-footer">
-  © 2026 Leah R. Abrams &amp; Sara N. Mann · <a href="mailto:theyeariwroteyou@gmail.com">theyeariwroteyou@gmail.com</a>
+  © 2026 Leah R. Abrams &amp; Sara N. Mann · Published by <a href="https://galiotpress.com/" target="_blank" rel="noopener">Galiot Press</a>
 </footer>
 
+<script src="js/site.js"></script>
 </body>
 </html>

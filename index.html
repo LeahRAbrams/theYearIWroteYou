@@ -9,75 +9,99 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
 <header class="site-header">
-  <a class="site-title" href="index.html">The Year I Wrote You</a>
-  <nav class="nav">
-    <a href="index.html" aria-current="page">Home</a>
-    <a href="about.html">About the Authors</a>
-    <a href="news.html">News &amp; Writing</a>
-  </nav>
+  <div class="wrap">
+    <a class="site-title" href="index.html">The Year I Wrote You</a>
+    <nav class="nav">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About the Authors</a>
+      <a href="news.html">News &amp; Writing</a>
+    </nav>
+  </div>
 </header>
 
 <main>
 
-  <section class="intro">
-    <img class="cover" src="images/cover.png" alt="Cover of The Year I Wrote You: A Memoir in Letters, by Leah R. Abrams and Sara N. Mann">
-    <p class="caps">A Memoir in Letters</p>
-    <p class="caps">Leah R. Abrams &amp; Sara N. Mann</p>
-    <p class="pub">Coming from <a href="https://galiotpress.com/" target="_blank" rel="noopener">Galiot Press</a> in May 2027</p>
-    <!-- When pre-orders open, replace with:
-         <a class="btn" href="PRE-ORDER-URL" target="_blank" rel="noopener">Pre-order</a> -->
-    <span class="btn soon">Pre-order link coming soon</span>
-  </section>
-
-  <section id="about">
-    <h2>About the book</h2>
-    <!-- DRAFT COPY: replace with the final publisher description. -->
-    <p>A mutual friend introduces Leah and Sara, and within weeks they have become each other’s lifeline. It is 2022. Leah’s husband, just 31, has been diagnosed with brain cancer. Sara is still grieving her mother while moving her family to Canada and learning to parent a second child.</p>
-    <p>Over the year that follows, the two women write to each other through Leah’s anticipatory grief, her husband’s death, and the strange new terrain of widowhood, while Sara returns to old losses of her own and tries to find herself again as a new parent in a new country. Drawn from the 110 emails they exchanged, the letters are funny and tender, frank and painful.</p>
-    <p>It is two illness stories and two grief stories at once. Above all, it is the story of one friendship told in conversation, and of what it means to bear unflinching witness to someone else’s life.</p>
-  </section>
-
-  <section id="praise">
-    <h2>Advance praise</h2>
-    <blockquote>
-      <!-- Paste the full Robin Black blurb here -->
-      <p>“Very simply, one of the most moving books I have read.”</p>
-      <cite>— Robin Black, author of <em>Life Drawing</em></cite>
-    </blockquote>
-  </section>
-
-  <section id="authors">
-    <h2>The authors</h2>
-    <div class="authors">
-      <div class="author">
-        <h3>Leah R. Abrams</h3>
-        <span class="caps">PhD, MPH</span>
-        <p>A researcher at Tufts University who writes about illness, grief and academic life.</p>
-      </div>
-      <div class="author">
-        <h3>Sara N. Mann</h3>
-        <span class="caps">Writer &amp; visual artist</span>
-        <p>Author of <em>Linked, Still</em>, a visual memoir.</p>
+  <section class="hero">
+    <div class="wrap">
+      <img class="cover" src="images/cover.png" alt="Cover of The Year I Wrote You: A Memoir in Letters, by Leah R. Abrams and Sara N. Mann">
+      <div>
+        <div class="eyebrow">A memoir in letters</div>
+        <h1>The Year<br>I Wrote <span>You</span></h1>
+        <p class="caps authors-line">Leah R. Abrams &amp; Sara N. Mann</p>
+        <blockquote>
+          “Very simply, one of the most moving books I have read.”
+          <cite>— Robin Black, author of <em>Life Drawing</em></cite>
+        </blockquote>
+        <p class="pub">Coming May 2027 · <a href="https://galiotpress.com/" target="_blank" rel="noopener">Galiot Press</a></p>
+        <div class="buttons">
+          <!-- When pre-orders open, replace the span with:
+               <a class="btn yellow" href="PRE-ORDER-URL" target="_blank" rel="noopener">Pre-order</a> -->
+          <span class="btn soon">Pre-order coming soon</span>
+          <a class="btn" href="#about">About the book</a>
+        </div>
       </div>
     </div>
-    <p><a href="about.html">More about the authors →</a></p>
   </section>
 
-  <section class="contact">
-    <h2>Contact</h2>
-    <p>For events, book clubs, interviews and media requests:</p>
+  <section class="block" id="about">
+    <div class="section-head reveal"><h2>About the book</h2></div>
+    <div class="col reveal">
+      <!-- DRAFT COPY: replace with the final publisher description. -->
+      <p class="dropcap">A mutual friend introduces Leah and Sara, and within weeks they have become each other’s lifeline. It is 2022. Leah’s husband, just 31, has been diagnosed with brain cancer. Sara is still grieving her mother while moving her family to Canada and learning to parent a second child.</p>
+      <p>Over the year that follows, the two women write to each other through Leah’s anticipatory grief, her husband’s death, and the strange new terrain of widowhood, while Sara returns to old losses of her own and tries to find herself again as a new parent in a new country. Drawn from the 110 emails they exchanged, the letters are funny and tender, frank and painful.</p>
+      <p>It is two illness stories and two grief stories at once. Above all, it is the story of one friendship told in conversation, and of what it means to bear unflinching witness to someone else’s life.</p>
+    </div>
+  </section>
+
+  <section class="block tint praise" id="praise">
+    <div class="section-head reveal"><h2>Advance praise</h2></div>
+    <div class="wrap">
+      <blockquote class="reveal">
+        <!-- Paste the full Robin Black blurb here; add more <blockquote> blocks for other praise -->
+        <p>“Very simply, one of the most moving books I have read.”</p>
+        <cite>Robin Black, author of <em>Life Drawing</em></cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="block" id="authors">
+    <div class="section-head reveal"><h2>The authors</h2></div>
+    <div class="wrap">
+      <div class="authors">
+        <div class="author reveal">
+          <div class="headshot">LA</div>
+          <h3>Leah R. Abrams</h3>
+          <span class="caps">PhD, MPH</span>
+          <p>A researcher at Tufts University who writes about illness, grief and academic life.</p>
+        </div>
+        <div class="author reveal">
+          <div class="headshot">SM</div>
+          <h3>Sara N. Mann</h3>
+          <span class="caps">Writer &amp; visual artist</span>
+          <p>Author of <em>Linked, Still</em>, a visual memoir.</p>
+        </div>
+      </div>
+      <p class="more"><a class="btn outline" href="about.html">More about the authors</a></p>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="eyebrow">May 2027 · Galiot Press</div>
+    <h2>Get in touch</h2>
+    <p>For events, book clubs, interviews and media requests</p>
     <p class="email"><a href="mailto:theyeariwroteyou@gmail.com">theyeariwroteyou@gmail.com</a></p>
   </section>
-
 </main>
 
 <footer class="site-footer">
-  © 2026 Leah R. Abrams &amp; Sara N. Mann · <a href="mailto:theyeariwroteyou@gmail.com">theyeariwroteyou@gmail.com</a>
+  © 2026 Leah R. Abrams &amp; Sara N. Mann · Published by <a href="https://galiotpress.com/" target="_blank" rel="noopener">Galiot Press</a>
 </footer>
 
+<script src="js/site.js"></script>
 </body>
 </html>
