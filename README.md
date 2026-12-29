@@ -22,12 +22,13 @@ Then open http://127.0.0.1:8765
 - `writing.html`: other writing by Leah and Sara
 - `css/site.css`: all styles; the colors are variables at the top
 - `images/cover.png`: the book cover
+- `images/leah.jpg`, `images/sara.jpg`: headshots cropped to 400×400 for the web
 
 ## To do before launch
 
 - [ ] Final book description (`index.html`, `#about`): the current text is a draft paraphrase
 - [ ] Full Robin Black blurb and any other praise (`#praise`)
-- [ ] Author bios and photos (`about.html`; save photos as `images/leah.jpg` and `images/sara.jpg`)
+- [ ] Author bios (`about.html`)
 - [ ] Pre-order link: replace the "coming soon" button in `index.html` (see the comment there)
 - [ ] Exact publication date once announced
 
