@@ -166,6 +166,14 @@ a:hover { color: var(--turquoise); }
   border-left: 2px solid var(--pink);
   font-size: 18px; font-style: italic; line-height: 1.45;
 }
+.hero h1 span { color: var(--pink); }
+.hero .authors-line { margin: 0 0 28px; }
+.hero blockquote2 {
+  margin: 0 0 30px; padding: 0 0 0 20px;
+  border-left: 2px solid var(--pink);
+  font-size: 18px; font-style: normal; line-height: 1.45;
+
+}
 .hero blockquote cite { display: block; margin-top: 6px; font-style: normal; font-size: 15px; color: var(--olive); }
 .hero .pub { font-family: var(--sans); font-size: 14px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink); margin: 0 0 22px; }
 .hero .pub a { color: inherit; }
