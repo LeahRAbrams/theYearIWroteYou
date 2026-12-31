@@ -165,13 +165,6 @@ a:hover { color: var(--turquoise); }
   margin: 0 0 30px; padding: 0 0 0 20px;
   border-left: 2px solid var(--pink);
   font-size: 18px; font-style: italic; line-height: 1.45;
-}
-.hero h1 span { color: var(--pink); }
-.hero .authors-line { margin: 0 0 28px; }
-.hero blockquote2 {
-  margin: 0 0 30px; padding: 0 0 0 20px;
-  border-left: 2px solid var(--pink);
-  font-size: 18px; font-style: normal; line-height: 1.45;
 
 }
 .hero blockquote cite { display: block; margin-top: 6px; font-style: normal; font-size: 15px; color: var(--olive); }
